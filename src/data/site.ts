@@ -1,0 +1,18 @@
+export const site = {
+  name: 'Vanapalli Venkata Parthiv',
+  shortName: 'Parthiv',
+  role: 'AI Engineer & Full-Stack Developer',
+  email: 'parthivvanapalli@gmail.com',
+  github: 'https://github.com/parthivvan',
+  linkedin: 'https://www.linkedin.com/in/parthiv-vanapalli-3841562a5/',
+  url: 'https://parthivvanapalli.vercel.app',
+  location: 'Hyderabad, India',
+  college: 'Keshav Memorial Institute of Technology',
+  degree: 'B.Tech, Computer Science and Engineering',
+  graduation: 'May 2027',
+  cgpa: '8.3 / 10',
+  availability: 'Open to AI engineering & full-stack internships · new grad 2027',
+  hook: 'I ship RAG pipelines, async Python/Node backends, and React apps — with one live production demo and 6 documented case studies.',
+  ogImage: 'https://parthivvanapalli.vercel.app/assets/parthiv-portrait.webp',
+  resumePath: '/assets/vanapalli-venkata-parthiv-resume.pdf',
+} as const

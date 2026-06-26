@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parthivvanapalli.vercel.app/sitemap.xml
